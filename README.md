@@ -1,51 +1,48 @@
-<p align="center"><sub>EPISEN PRÉSENTE · UNE PRODUCTION ITS</sub></p>
-<h1 align="center">🎬 MICHAEL LEBLANC</h1>
-<p align="center"><i>dans « Ingénieur IA »</i></p>
-<p align="center">Machine Learning · NLP · Vision · Spatial</p>
+<h1 align="center">👾 PLAYER 1 : MICHAEL LEBLANC</h1>
+<p align="center"><b>Classe : Mage de la data</b> · Guilde EPISEN (ITS) · Spécialité intelligence artificielle</p>
 
 <p align="center">
-  <a href="https://LEBLANC-Michael.github.io"><img src="https://img.shields.io/badge/▶%20Voir%20la%20bande--annonce-b3122e?style=for-the-badge"></a>
-  <img src="https://img.shields.io/badge/Prochainement-Stage%20IA%20·%20mars%202027-e8c547?style=for-the-badge&labelColor=0a0807">
+  <a href="https://LEBLANC-Michael.github.io"><img src="https://img.shields.io/badge/●%20Pilule%20rouge-Voir%20le%20portfolio-ff2a6d?style=for-the-badge&labelColor=0d0221"></a>
+  <img src="https://img.shields.io/badge/Prochaine%20quête-Stage%20IA%20·%20mars%202027-05d9e8?style=for-the-badge&labelColor=0d0221">
 </p>
 
----
+~~~
+> PRESS START
+> Chargement du personnage............ OK
+> Python ███████████████████░░  4 ans
+> SQL    ████████████████░░░░░  4 ans
+> C      █████████████░░░░░░░░  3 ans
+> Café   █████████████████████  ∞
+~~~
 
-### 🎞️ Synopsis
-Élève ingénieur à l'**EPISEN** (filière ITS), spécialisé en **intelligence artificielle**. Des signaux du corps humain jusqu'aux débris en orbite, je construis des modèles sur des données réelles, en **santé**, dans le **spatial** et l'**aéronautique**.
-En coulisses : **planétarium**, **serious games** et **réalité virtuelle**.
+### 🗺️ Journal de quêtes · 10 / 10 terminées
+| | Quête | Clin d'œil |
+|---|---|---|
+| 🦾 | [**EMG Hand Gesture**](https://github.com/LEBLANC-Michael/emg-hand-gesture-classification) — gestes de la main via signaux EMG | *Je sens une perturbation dans les muscles...* |
+| 🧠 | [**DeepSleepNet**](https://github.com/sophni/projet_R10) — stades du sommeil à partir d'EEG | *Un rêve dans un rêve dans un réseau de neurones* |
+| 👽 | **TruthLens** — détection de contenus générés par IA | *La vérité est ailleurs... ou générée par IA* |
+| 🐉 | [**Brand Pulse**](https://github.com/LEBLANC-Michael/luxury-brand-pulse) — analyse de sentiment sur les réseaux | *Le bad buzz arrive* |
+| 🛰️ | [**Orbital Collision Watch**](https://github.com/LEBLANC-Michael/orbital-collision-watch) — risque de collision en orbite | *Houston, on a un débris* |
+| 🚀 | [**Contrail Route Optimizer**](https://github.com/LEBLANC-Michael/contrail-route-optimizer) — routes aériennes sans traînées | *Vers l'infini et au-delà... proprement* |
+| ⚽ | [**Football Tactical AI**](https://github.com/LEBLANC-Michael/football-tactical-ai) — analyse tactique par l'IA | *Le terrain de 80 km, version data* |
+| 🪐 | **Planet Lander** — spectacle de planétarium | *Un petit pas pour l'homme, un grand show sous le dôme* |
+| 🏥 | **Sim Pital** — serious game de gestion d'hôpital | *Attrapez-les tous... les patients* |
+| 🤖 | **Tri en VR** — tri des déchets sur Meta Quest 3 | *Le petit robot trieur approuve* |
 
-### 🍿 Actuellement à l'affiche
-| | Film | Genre | Pitch |
-|---|---|---|---|
-| 🦾 | [**EMG Hand Gesture**](https://github.com/LEBLANC-Michael/emg-hand-gesture-classification) | Science-fiction | Reconnaissance de gestes via signaux EMG |
-| 🧠 | [**DeepSleepNet**](https://github.com/sophni/projet_R10) | Thriller onirique | Stades du sommeil à partir d'EEG |
-| 🔍 | **TruthLens** | Polar | Détection de contenus générés par IA |
-| 💬 | [**Brand Pulse**](https://github.com/LEBLANC-Michael/luxury-brand-pulse) | Chronique sociale | Analyse de sentiment sur les réseaux |
-| 🛰️ | [**Orbital Collision Watch**](https://github.com/LEBLANC-Michael/orbital-collision-watch) | Space opera | Risque de collision débris / satellites |
-| ✈️ | [**Contrail Route Optimizer**](https://github.com/LEBLANC-Michael/contrail-route-optimizer) | Aventure aérienne | Routes aériennes sans traînées |
-| ⚽ | [**Football Tactical AI**](https://github.com/LEBLANC-Michael/football-tactical-ai) | Film de sport | Analyse tactique par l'IA |
-| 🪐 | **Planet Lander** | Documentaire | Spectacle de planétarium |
-| 🏥 | **Sim Pital** | Série médicale | Serious game de gestion d'hôpital |
-| ♻️ | **Tri en VR** | Expérience immersive | Tri des déchets sur Meta Quest 3 |
+### 🎒 Inventaire
+![Python](https://img.shields.io/badge/Python-légendaire-ff9f1c?style=flat-square&logo=python&logoColor=white&labelColor=3776AB)
+![PyTorch](https://img.shields.io/badge/PyTorch-légendaire-ff9f1c?style=flat-square&logo=pytorch&logoColor=white&labelColor=EE4C2C)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-légendaire-ff9f1c?style=flat-square&logo=scikitlearn&logoColor=white&labelColor=F7931E)
+![Transformers](https://img.shields.io/badge/Transformers-épique-b967ff?style=flat-square&logo=huggingface&logoColor=black&labelColor=FFD21E)
+![SQL](https://img.shields.io/badge/SQL-épique-b967ff?style=flat-square&logo=postgresql&logoColor=white&labelColor=4479A1)
+![Pandas](https://img.shields.io/badge/Pandas-épique-b967ff?style=flat-square&logo=pandas&logoColor=white&labelColor=150458)
+![Unity](https://img.shields.io/badge/Unity-rare-05d9e8?style=flat-square&logo=unity&logoColor=white&labelColor=000000)
+![JavaScript](https://img.shields.io/badge/JavaScript-rare-05d9e8?style=flat-square&logo=javascript&logoColor=black&labelColor=F7DF1E)
 
-<sub>Toutes les productions sont terminées ✅</sub>
-
-### 🎭 Casting technique
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### 🎟️ Box-office
+### 🏆 Tableau des scores
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=LEBLANC-Michael&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0a0807&title_color=e8c547&icon_color=b3122e">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LEBLANC-Michael&layout=compact&hide_border=true&bg_color=0a0807&title_color=e8c547">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=LEBLANC-Michael&show_icons=true&hide_border=true&bg_color=0d0221&title_color=f9f871&icon_color=ff2a6d&text_color=f5f0ff">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LEBLANC-Michael&layout=compact&hide_border=true&bg_color=0d0221&title_color=f9f871&text_color=f5f0ff">
 </p>
 
-<p align="center"><sub>Aucun modèle n'a été maltraité pendant l'entraînement · FIN</sub></p>
+<p align="center"><b>CONTINUE ? 9... 8... 7...</b><br><sub>Player 2, prêt à rejoindre la partie ? · Aucun gremlin n'a été nourri après minuit</sub></p>
